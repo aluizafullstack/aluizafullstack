@@ -44,7 +44,7 @@ public class MinhaJornada {
 | [🏥 **MedClinic API**](https://github.com/aluizafullstack/medclinic-api) | Backend + Segurança | Node.js, TypeScript, Express, PostgreSQL | API REST de clínica médica com autenticação JWT, controle de acesso por perfil, agendamento de consultas e documentação Swagger |
 | [🔐 **Relatório de Segurança da Informação: Cleithulhu Tech**](https://github.com/aluizafullstack/seguranca-informacao-cleithulhu) | Segurança + Backend | Node.js, TypeScript | Análise de riscos, controles técnicos e plano de resposta a incidentes |
 | [📚 **bookstore-manager-cli**](https://github.com/aluizafullstack/bookstore-manager-cli) | Backend | Linha de comando | Aplicação de linha de comando para gerenciar uma livraria |
-| [💻 **PortfolioTerminal**](https://github.com/aluizafullstack/PortfolioTerminal) | Web | HTML, CSS, JavaScript | Desenvolvimento web e lógica de interface |
+| [💻 **PortfolioTerminal**](https://aluizafullstack.github.io/ana-luiza-portfolio/) | Web | HTML, CSS, JavaScript | Desenvolvimento web e lógica de interface |
 
 ---
 
