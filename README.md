@@ -41,9 +41,35 @@ public class MinhaJornada {
 
 | Projeto | Foco | Stack | O que demonstra |
 | --- | --- | --- | --- |
-| [🔐 **Relatório de Segurança da Informação: Cleithulhu Tech**](#-destaque-relatório-de-segurança-da-informação) | Segurança + Backend | Node.js, TypeScript | Análise de riscos, controles técnicos e plano de resposta a incidentes |
-| [☕ **DevTask-Manager**](https://github.com/aluizafullstack/DevTask-Manager) | Backend | Java | Arquitetura Java e lógica de aplicações |
+| [🏥 **MedClinic API**](https://github.com/aluizafullstack/medclinic-api) | Backend + Segurança | Node.js, TypeScript, Express, PostgreSQL | API REST de clínica médica com autenticação JWT, controle de acesso por perfil, agendamento de consultas e documentação Swagger |
+| [🔐 **Relatório de Segurança da Informação: Cleithulhu Tech**](https://github.com/aluizafullstack/seguranca-informacao-cleithulhu) | Segurança + Backend | Node.js, TypeScript | Análise de riscos, controles técnicos e plano de resposta a incidentes |
+| [📚 **bookstore-manager-cli**](https://github.com/aluizafullstack/bookstore-manager-cli) | Backend | Linha de comando | Aplicação de linha de comando para gerenciar uma livraria |
 | [💻 **PortfolioTerminal**](https://github.com/aluizafullstack/PortfolioTerminal) | Web | HTML, CSS, JavaScript | Desenvolvimento web e lógica de interface |
+
+---
+
+# 🏥 Destaque: MedClinic API
+
+[**Repositório**](https://github.com/aluizafullstack/medclinic-api) · API REST de backend para gerenciar uma clínica médica, com foco em **autenticação e autorização**.
+
+**Stack:** Node.js · TypeScript · Express · PostgreSQL · TypeORM (migrations) · Swagger · Winston · Jest · Docker Compose
+
+| Área | O que a API faz |
+| --- | --- |
+| **Funcionalidades** | Cadastro e login com JWT, CRUD de especialidades, médicos e pacientes (com filtros e paginação) e agendamento de consultas |
+| **Regras de negócio** | Não permite marcar dois atendimentos no mesmo horário para o mesmo médico e não permite alterar consultas concluídas ou canceladas |
+| **Relatórios** | Relatórios gerenciais restritos ao administrador |
+| **Documentação** | Swagger em `/api-docs` e health check em `/health-check` |
+
+**Segurança aplicada:**
+
+* Autenticação JWT com expiração do token
+* Controle de acesso por perfil (administrador e atendente)
+* Senhas com hash bcrypt, nunca retornadas pela API
+* Rate limiting, mais rígido no login e no cadastro
+* CORS restrito às origens configuradas, sem curinga
+* Validação de entrada e erros genéricos que não expõem detalhes internos
+* Segredos em variáveis de ambiente, fora do repositório
 
 ---
 
@@ -108,6 +134,8 @@ style D fill:#1f6feb,color:#fff
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -133,6 +161,11 @@ style D fill:#1f6feb,color:#fff
 ✓ CRUD
 ✓ Autenticação e tratamento de erros
 ✓ SQL vs NoSQL
+✓ PostgreSQL com TypeORM (migrations)
+✓ Autenticação JWT e controle de acesso por perfil
+✓ Documentação de API com Swagger
+✓ Testes com Jest
+✓ Docker e Docker Compose
 
 🔐 Segurança da Informação
 ✓ Tríade CIA (confidencialidade, integridade e disponibilidade)
@@ -200,10 +233,11 @@ style D fill:#1f6feb,color:#fff
 * [x] Documentar projetos com README profissional
 * [x] Aprender os fundamentos de backend com Node.js e TypeScript
 * [x] Entregar um relatório técnico de Segurança da Informação
+* [x] Publicar projetos de backend no GitHub (MedClinic API e bookstore-manager-cli)
 
 ### Próximos passos
 
-* [ ] Publicar no GitHub um projeto de backend com MFA e gestão de segredos
+* [ ] Publicar o relatório de segurança no GitHub, com os exemplos de código
 * [ ] Concluir o curso de Java e aplicar em um projeto com Spring Boot
 * [ ] Construir uma aplicação Full Stack completa (React + Java)
 
