@@ -1,11 +1,11 @@
 <div align="center">
 
-# 👨‍💻 Ana Luiza
+# 👩‍💻 Ana Luiza
 
-### Desenvolvedora em Formação | Seguindo o Plano "A Desenvolvedora"
+### Desenvolvedora em Formação | Backend e Segurança da Informação
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/analuizafullstack/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:a.luiza.fullstack@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/analuizafullstack/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.luiza.fullstack@gmail.com)
 
 </div>
 
@@ -15,24 +15,61 @@
 
 > *"Cada projeto é pensado como produto real, com arquitetura limpa e diferencial técnico"*
 
-Estou em uma jornada estruturada de desenvolvimento **Full Stack**, seguindo um plano de estudos sólido que vai dos fundamentos até aplicações completas com arquitetura profissional.
+Estou em uma jornada estruturada de desenvolvimento **Full Stack**, seguindo o plano **"A Desenvolvedora"**, com foco atual em **backend (Node.js, TypeScript e Java)** e **segurança da informação**.
 
-Meu diferencial: **não apenas codifico — projeto cada linha pensando em impacto real.**
+Meu diferencial: **não apenas codifico: projeto cada linha pensando em impacto real e em como proteger o que construo.**
 
-Projetos como **DevTask-Manager** e **PortfolioTerminal** demonstram minha evolução em **arquitetura Java, lógica de aplicações e desenvolvimento web**.
+Meus projetos mostram essa evolução em **arquitetura Java, backend com Node.js e TypeScript, controles de segurança e desenvolvimento web**.
 
 ```java
 public class MinhaJornada {
-    private String fase = "Base de Desenvolvimento";
-    private String foco = "HTML, CSS, JavaScript e Java";
-    
+    private String fase = "Backend e Segurança da Informação";
+    private String foco = "Node.js, TypeScript, Java e Segurança";
+
     public void evoluir() {
         estudar();
         praticar();
         construir();
+        proteger();
     }
 }
 ```
+
+---
+
+# 🧩 Projetos em Destaque
+
+| Projeto | Foco | Stack | O que demonstra |
+| --- | --- | --- | --- |
+| [🔐 **Relatório de Segurança da Informação: Cleithulhu Tech**](#-destaque-relatório-de-segurança-da-informação) | Segurança + Backend | Node.js, TypeScript | Análise de riscos, controles técnicos e plano de resposta a incidentes |
+| [☕ **DevTask-Manager**](https://github.com/aluizafullstack/DevTask-Manager) | Backend | Java | Arquitetura Java e lógica de aplicações |
+| [💻 **PortfolioTerminal**](https://github.com/aluizafullstack/PortfolioTerminal) | Web | HTML, CSS, JavaScript | Desenvolvimento web e lógica de interface |
+
+---
+
+# 🔐 Destaque: Relatório de Segurança da Informação
+
+Relatório técnico em que atuo como consultora de segurança de uma empresa fictícia, a **Cleithulhu Tech** (plataforma de entregas), com foco no **backend em Node.js e TypeScript**.
+
+O cenário tinha três falhas reais: **credenciais mestras compartilhadas, arquivos `.env` versionados no GitHub e acesso remoto sem MFA**.
+
+| Etapa | O que entreguei |
+| --- | --- |
+| **Ativos e tríade CIA** | 3 ativos críticos (cadastro de clientes, credenciais de infraestrutura e chaves Pix/tokens), com o impacto de cada um em confidencialidade, integridade e disponibilidade |
+| **Ameaças e vulnerabilidades** | Vazamento de segredos no GitHub e credential stuffing/phishing sem MFA, com agente, brecha e cenário de risco |
+| **Controles (defesa em profundidade)** | Gestão de segredos (`.gitignore`, variáveis de ambiente e hook de pre-commit), MFA com TOTP e menor privilégio no banco |
+| **Política do Guardanapo** | 3 regras inegociáveis para o time, cada uma com a forma de auditar |
+| **Resposta a incidentes** | Plano em 3 fases (identificação, contenção e recuperação) para vazamento de credenciais |
+| **Demonstração prática** | Exemplos em Node.js + TypeScript: bloqueio de commit com segredo e rota administrativa protegida por MFA |
+
+```ts
+// Rota sensível só responde com o segundo fator validado no servidor
+app.post('/admin/rotacionar-chave-pix', exigirMFA(buscarSegredo), (_req, res) => {
+  res.json({ ok: true });
+});
+```
+
+**Conceitos aplicados:** tríade CIA · defesa em profundidade · MFA (TOTP) · menor privilégio · gestão de segredos · resposta a incidentes · LGPD
 
 ---
 
@@ -41,9 +78,12 @@ public class MinhaJornada {
 ```mermaid
 graph TD
 A[Base Web<br/>HTML + CSS] --> B[JavaScript<br/>DOM + Lógica]
-B --> C[Backend Node.js]
-C --> D[Spring Boot]
-D --> E[Full Stack<br/>React + Java]
+B --> C[Backend<br/>Node.js + TypeScript]
+C --> D[Segurança da Informação<br/>Controles + LGPD]
+D --> E[Spring Boot]
+E --> F[Full Stack<br/>React + Java]
+style C fill:#1f6feb,color:#fff
+style D fill:#1f6feb,color:#fff
 ```
 
 ---
@@ -52,46 +92,58 @@ D --> E[Full Stack<br/>React + Java]
 
 **Cursos atuais**
 
-* Java COMPLETO – POO + Projetos
+* Java COMPLETO: POO + Projetos
 * JavaScript e TypeScript do básico ao avançado
-* HTML e CSS moderno
+* Backend com Node.js
+* Segurança da Informação
 
 ---
 
-# 🛠️ Tecnologias que Estou Aprendendo
+# 🛠️ Tecnologias
 
 <div align="center">
 
 ### Foco Atual
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+### Base Web
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
 ---
 
-# 📚 O que já aprendi
+# ✅ O Que Já Aprendi
 
 ```
-🌐 HTML
-✓ Estrutura de páginas web
-✓ Formulários e inputs
-✓ Tabelas e organização de dados
-✓ Boas práticas, SEO e acessibilidade
+🖥 Backend
+✓ Node.js e NPM
+✓ TypeScript aplicado ao backend
+✓ Modularização (CommonJS)
+✓ Express.js
+✓ Arquitetura MVC
+✓ CRUD
+✓ Autenticação e tratamento de erros
+✓ SQL vs NoSQL
 
-🎨 CSS
-✓ Seletores CSS
-✓ Box Model
-✓ CSS Grid
-✓ Flexbox
-✓ Responsividade
-✓ Cores, fontes e backgrounds
+🔐 Segurança da Informação
+✓ Tríade CIA (confidencialidade, integridade e disponibilidade)
+✓ Mapeamento de ativos críticos
+✓ Análise de ameaças e vulnerabilidades
+✓ Defesa em profundidade
+✓ Gestão de segredos (.gitignore, variáveis de ambiente, hook de pre-commit)
+✓ MFA com TOTP
+✓ Princípio do menor privilégio
+✓ Plano de resposta a incidentes
+✓ Noções de LGPD
 
 ⚙️ JavaScript
 ✓ Tipos de dados e escopo
@@ -101,21 +153,22 @@ D --> E[Full Stack<br/>React + Java]
 ✓ Funções e eventos
 ✓ Manipulação do DOM
 ✓ Validação de formulários
-
-🧠 JavaScript Avançado
 ✓ Programação Orientada a Objetos
 ✓ Promises e assincronia
 ✓ JSON
 
-🖥 Backend (Fundamentos)
-✓ Node.js
-✓ NPM
-✓ Modularização (CommonJS)
-✓ Express.js
-✓ Arquitetura MVC
-✓ CRUD
-✓ Autenticação e tratamento de erros
-✓ SQL vs NoSQL
+🌐 HTML
+✓ Estrutura de páginas web
+✓ Formulários e inputs
+✓ Tabelas e organização de dados
+✓ Boas práticas, SEO e acessibilidade
+
+🎨 CSS
+✓ Seletores CSS
+✓ Box Model
+✓ CSS Grid e Flexbox
+✓ Responsividade
+✓ Cores, fontes e backgrounds
 ```
 
 ---
@@ -138,52 +191,29 @@ D --> E[Full Stack<br/>React + Java]
 
 ---
 
-# 🎯 Objetivos 2025-2026
+# 🎯 Objetivos
 
-### Até Final de 2025
+### Concluídos
 
 * [x] Concluir cursos ativos
 * [x] Finalizar base de desenvolvimento web
 * [x] Documentar projetos com README profissional
+* [x] Aprender os fundamentos de backend com Node.js e TypeScript
+* [x] Entregar um relatório técnico de Segurança da Informação
 
-### Primeiro Semestre 2026
+### Próximos passos
 
-* [ ] Avançar em JavaScript
-* [ ] Iniciar desenvolvimento backend
-* [ ] Contribuir para projetos open source
-
-### Segundo Semestre 2026
-
-* [ ] Desenvolver aplicações completas
-* [ ] Ter projetos profissionais no GitHub
-* [ ] Publicar conteúdos sobre minha jornada
+* [ ] Publicar no GitHub um projeto de backend com MFA e gestão de segredos
+* [ ] Concluir o curso de Java e aplicar em um projeto com Spring Boot
+* [ ] Construir uma aplicação Full Stack completa (React + Java)
 
 ---
-
-# 💭 Filosofia de Desenvolvimento
-
-| 🎯 Arquitetura             | 💡 Propósito             | 📈 Evolução            | 🏗️ Qualidade         |
-| -------------------------- | ------------------------ | ---------------------- | --------------------- |
-| Planejar antes de executar | Resolver problemas reais | Melhorar continuamente | Código limpo é padrão |
-
-> “Código sem propósito é só texto. Eu construo sistemas que fazem diferença.”
-
----
-
-# 💬 Vamos Conectar?
-
-* 🤝 Trocar experiências
-* 💡 Discutir arquitetura e boas práticas
-* 📚 Compartilhar recursos de estudo
-* 🚀 Colaborar em projetos
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/analuizafullstack/)
+**Obrigada pela visita! Vamos conversar?** 💬
 
 </div>
-
----
 
 <div align="center">
 
